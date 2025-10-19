@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "ange@test.com",
+      "password": "ange123"
+    }
+  ],
+  "recipes": [
+    {
+      "id": 101,
+      "title": "Ensalada rápida",
+      "ingredients": [
+        "Lechuga",
+        "Tomate",
+        "Aceite",
+        "Sal"
+      ],
+      "steps": [
+        "Lavar",
+        "Cortar",
+        "Aliñar",
+        "mezclar"
+      ],
+      "author": "admin@test.com",
+      "comments": ""
+    },
+    {
+      "id": 1760799364971,
+      "title": "Sándwich cubano",
+      "ingredients": [
+        "Mostaza de Dijon 10 g",
+        "Pan de chapata individual 2",
+        "Jamón cocido lonchas 4",
+        "Salami lonchas 6",
+        "Lomo de cerdo asado lonchas 4",
+        "Pepinillo grande 3",
+        "Mantequilla temperatura ambiente 10 g"
+      ],
+      "steps": [
+        "Cortamos los panes por la mitad, longitudinalmente, y untamos el interior de la tapa con mostaza. En las otras mitades del pan vamos colocando los ingredientes: el jamón, el salami, el lomo, el queso y el pepinillo (previamente loncheado). Es importante respetar el orden de los ingredientes. Cerramos los bocadillos con las tapas y pincelamos la superficie de cada uno con mantequilla. Si la fundimos unos segundos en el microondas será más fácil la tarea. Colocamos los bocadillos en una plancha, grill o sandwichera, cerramos y dejamos que se tueste el pan unos minutos. Si tenemos una plancha con calor regulable, lo ponemos a temperatura suave para que el queso se funda lentamente. Una vez listos, cortamos los sándwiches cubanos por la mitad y servimos inmediatamente."
+      ],
+      "author": null,
+      "comments": "Receta para 2 personas."
+    },
+    {
+      "id": 1760799633920,
+      "title": "Galletas de mantequilla",
+      "ingredients": [
+        "200 gramos mantequilla pomada (blandita a temperatura ambiente)",
+        "120 gramos azúcar",
+        "280 gramos de harina de trigo",
+        "1 cucharadita esencia de vainilla"
+      ],
+      "steps": [
+        "En un bol comenzamos mezclando la mantequilla con el azúcar. Recordad que la mantequilla debe de estar a temperatura ambiente para poder trabajar bien con ella. Mezclamos muy bien.",
+        "Una vez mezclado, agregamos la cucharadita de esencia de vainilla.",
+        "Continuamos con la harina tamizada. Pasamos la harina por un colador antes de incorporarla al bol. Mezclamos muy bien.",
+        "Ahora es momento de darles forma. Lo más fácil es hacer un rollito como veis a continuación con la ayuda de papel film y meterlo en la nevera durante 1 hora más o menos. A partir de ahí, lo que haremos sera «cortar rodajas» de 1 cm más o menos y hornearlas.",
+        "Las ponemos en un bandeja de horno cortadas y las horneamos a 180º durante unos 11-12 minutos. En el momento que veamos que se empiezan a dorar los bordes las sacamos. Si veis que están blanditas no las dejéis más porque yo cometí una vez ese error, cuando se enfrían se endurecen. Así que no os preocupéis si tocáis alguna y la veis blanda."
+      ],
+      "author": null,
+      "comments": "La receta es para galletas sencillas, pero puede agregar el topping que desee"
+    },
+    {
+      "id": 1760817089914,
+      "title": "Pasticho",
+      "ingredients": [
+        "Carne Molida",
+        "Pasta",
+        "Queso",
+        "Jamon"
+      ],
+      "steps": [
+        "No quemar las pasta",
+        "Cocinar la comida",
+        "Comer"
+      ],
+      "author": null,
+      "comments": "No morder la lengua\nComer lento"
+    },
+    {
+      "id": 1760827870304,
+      "title": "ayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayuda",
+      "ingredients": [
+        "ayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayuda"
+      ],
+      "steps": [
+        "ayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayuda"
+      ],
+      "author": null,
+      "comments": "ayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayudaayuda"
+    }
+  ]
+}
