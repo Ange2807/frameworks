@@ -14,7 +14,7 @@ import { AuthService } from '../services/auth.service';
       <form (ngSubmit)="submit()">
         <label>Usuario <input [(ngModel)]="username" name="username" required /></label>
         <label>Contraseña <input type="password" [(ngModel)]="password" name="password" required /></label>
-        <button type="submit">Entrar</button>
+        <button type="submit" class="btn btn-primary">Entrar</button>
       </form>
       <p>¿No tienes cuenta? <a (click)="gotoRegister()">Regístrate</a></p>
       <p class="error" *ngIf="error">{{ error }}</p>
@@ -22,9 +22,11 @@ import { AuthService } from '../services/auth.service';
   `,
   styles: [
     `
-    .auth{max-width:420px;margin:60px auto;padding:16px;border-radius:8px}
-    label{display:block;margin:8px 0}
-    .error{color:#b00}
+    .auth{max-width:460px;margin:48px auto;padding:20px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03);box-shadow:0 18px 40px rgba(0,0,0,0.6)}
+    label{display:block;margin:6px 0;color:var(--muted);font-weight:600}
+    input{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+    button{margin-top:6px}
+    .error{color:#ff6b6b;margin-top:8px}
   `,
   ],
 })

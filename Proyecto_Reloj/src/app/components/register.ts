@@ -20,7 +20,12 @@ import { AuthService } from '../services/auth.service';
     </div>
   `,
   styles: [
-    `.auth{max-width:420px;margin:60px auto;padding:16px;border-radius:8px} label{display:block;margin:8px 0} .error{color:#b00}`,
+    `
+    .auth{max-width:460px;margin:48px auto;padding:20px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03);box-shadow:0 18px 40px rgba(0,0,0,0.6)}
+    label{display:block;margin:6px 0;color:var(--muted);font-weight:600}
+    input{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+    .error{color:#ff6b6b;margin-top:8px}
+  `,
   ],
 })
 export class Register {

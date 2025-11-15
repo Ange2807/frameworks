@@ -16,6 +16,13 @@ export class AuthService {
     if (raw) {
       try { this._currentUser.set(JSON.parse(raw)); } catch {}
     }
+    // Ensure there's at least one user for first-run convenience
+    const users = this.getUsers();
+    if (users.length === 0) {
+      const defaultUser: UserRecord = { username: 'admin', password: 'admin' };
+      users.push(defaultUser);
+      localStorage.setItem('pr_users', JSON.stringify(users));
+    }
   }
 
   register(username: string, password: string): boolean {
